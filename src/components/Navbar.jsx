@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ArrowUpRight, Volume2, VolumeX, Languages } from 'lucide-react';
+import { Menu, X, ArrowUpRight, Music2, Languages } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function Navbar() {
@@ -8,17 +8,14 @@ export default function Navbar() {
   const [activeSection, setActiveSection]   = useState('hero');
   const [isScrolled, setIsScrolled]         = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [isAudioOn, setIsAudioOn]           = useState(false);
-  const audioContextRef                     = useRef(null);
-  const oscillatorRef                       = useRef(null);
-  const gainNodeRef                         = useRef(null);
 
-  const navItems = [
-    { id: 'hero',      label: t.nav.home },
-    { id: 'portfolio', label: t.nav.projects },
-    { id: 'music',     label: t.nav.soundtrack },
-    { id: 'contact',   label: t.nav.contact },
-  ];
+  const navItems = useMemo(() => [
+    { id: 'hero',         label: t.nav.home },
+    { id: 'portfolio',    label: t.nav.projects },
+    { id: 'certificates', label: t.nav.certificates },
+    { id: 'music',        label: t.nav.soundtrack },
+    { id: 'contact',      label: t.nav.contact },
+  ], [t]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -36,50 +33,6 @@ export default function Navbar() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, [navItems]);
-
-  const toggleAudio = () => {
-    if (!isAudioOn) {
-      try {
-        const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return;
-        const ctx = audioContextRef.current || new AudioCtx();
-        audioContextRef.current = ctx;
-
-        if (ctx.state === 'suspended') {
-          ctx.resume();
-        }
-
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(136.1, ctx.currentTime);
-
-        gain.gain.setValueAtTime(0.001, ctx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.035, ctx.currentTime + 2);
-
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start();
-
-        oscillatorRef.current = osc;
-        gainNodeRef.current = gain;
-        setIsAudioOn(true);
-      } catch (e) {
-        console.warn('Audio not supported or blocked:', e);
-      }
-    } else {
-      if (gainNodeRef.current && audioContextRef.current) {
-        gainNodeRef.current.gain.exponentialRampToValueAtTime(0.0001, audioContextRef.current.currentTime + 0.8);
-        setTimeout(() => {
-          if (oscillatorRef.current) {
-            try { oscillatorRef.current.stop(); } catch (_) {}
-          }
-        }, 800);
-      }
-      setIsAudioOn(false);
-    }
-  };
 
   const scrollTo = (id) => {
     const el = document.getElementById(id);
@@ -99,7 +52,7 @@ export default function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className={[
-          'pointer-events-auto w-full max-w-4xl rounded-full',
+          'pointer-events-auto w-full max-w-5xl rounded-full',
           'flex items-center justify-between',
           'transition-all duration-300',
           'bg-[#0D0D0D]/90 backdrop-blur-xl border border-white/10',
@@ -161,22 +114,14 @@ export default function Navbar() {
             <span className="text-[9px] text-[#94A3B8]">{lang === 'id' ? 'EN' : 'ID'}</span>
           </button>
 
-          {/* Sound Ambience Toggle */}
+          {/* Music Shortcut */}
           <button
-            onClick={toggleAudio}
-            className={`p-1.5 sm:p-2 rounded-full border transition-all text-xs flex items-center gap-1 ${
-              isAudioOn
-                ? 'bg-[#DC2626]/20 border-[#DC2626] text-[#EF4444] shadow-[0_0_12px_rgba(220,38,38,0.4)]'
-                : 'bg-white/5 border-white/10 text-[#94A3B8] hover:text-white hover:bg-white/10'
-            }`}
-            title={isAudioOn ? t.nav.soundOff : t.nav.soundOn}
-            aria-label="Toggle Audio"
+            onClick={() => scrollTo('music')}
+            className="p-1.5 sm:p-2 rounded-full border transition-all text-xs flex items-center gap-1 bg-white/5 border-white/10 text-[#94A3B8] hover:text-white hover:bg-white/10 hover:border-[#1DB954]/50"
+            title={t.nav.soundtrack}
+            aria-label={t.nav.soundtrack}
           >
-            {isAudioOn ? (
-              <Volume2 size={13} className="animate-pulse" />
-            ) : (
-              <VolumeX size={13} />
-            )}
+            <Music2 size={13} />
           </button>
 
           {/* Internship Status Badge (Pulsing Green Pill) */}

@@ -47,46 +47,7 @@ export default function Hero() {
           ======================================================== */}
       <div className="relative w-full flex-1 flex items-center justify-center my-auto py-4 sm:py-8">
 
-        {/* 1. LAYER 1 (BEHIND PHOTO): SOLID DEEP CRIMSON TEXT "PORTFOLIO" */}
-        <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 flex justify-center pointer-events-none select-none z-0 overflow-hidden w-full max-w-full px-2">
-          <motion.h1
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="font-condensed font-black tracking-widest uppercase text-center select-none"
-            style={{
-              fontSize: 'clamp(54px, 14.5vw, 240px)',
-              letterSpacing: '0.06em',
-              color: '#881337',
-              textShadow: '0 0 60px rgba(185, 28, 28, 0.35)',
-              lineHeight: 0.85,
-            }}
-          >
-            PORTFOLIO
-          </motion.h1>
-        </div>
-
-        {/* 2. LAYER 3 (OVER PHOTO): STROKED & SEMI-TRANSPARENT TEXT "PORTFOLIO" */}
-        <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 flex justify-center pointer-events-none select-none z-20 overflow-hidden w-full max-w-full px-2">
-          <motion.h1
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="font-condensed font-black tracking-widest uppercase text-center select-none"
-            style={{
-              fontSize: 'clamp(54px, 14.5vw, 240px)',
-              letterSpacing: '0.06em',
-              lineHeight: 0.85,
-              WebkitTextStroke: '1.5px rgba(239, 68, 68, 0.75)',
-              color: 'rgba(220, 38, 38, 0.12)',
-              mixBlendMode: 'screen',
-            }}
-          >
-            PORTFOLIO
-          </motion.h1>
-        </div>
-
-        {/* 3. THREE-COLUMN EDITORIAL CONTENT (LEFT TEXT | CENTER PORTRAIT | RIGHT STATS) */}
+        {/* THREE-COLUMN EDITORIAL CONTENT (LEFT TEXT | CENTER PORTRAIT | RIGHT STATS) */}
         <div className="container mx-auto px-4 sm:px-6 lg:px-12 max-w-7xl relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-4 items-center">
 
@@ -100,6 +61,13 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="md:col-span-2 lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left z-30 order-2 lg:order-1 pt-2 lg:pt-0"
             >
+              <span
+                className="md:hidden select-none font-condensed text-5xl font-black uppercase tracking-[0.14em] mb-1"
+                style={{ color: 'rgba(220, 38, 38, 0.16)', WebkitTextStroke: '1px rgba(239, 68, 68, 0.6)' }}
+              >
+                PORTFOLIO
+              </span>
+
               {/* Handwritten script: "Hello, I'm" / "Halo, Saya" */}
               <span
                 className="font-handwriting text-xl sm:text-2xl lg:text-3xl text-[#EF4444] font-bold tracking-wide mb-1"
@@ -118,12 +86,12 @@ export default function Hero() {
               </h2>
 
               {/* Role Title in Red */}
-              <div className="font-mono text-xs sm:text-sm font-bold text-[#DC2626] uppercase tracking-wider mb-3 sm:mb-4">
+              <div className="w-full font-mono text-xs sm:text-sm font-bold text-[#DC2626] uppercase tracking-wider mb-3 sm:mb-4">
                 {t.hero.roleHeadline}
               </div>
 
               {/* Description Paragraph */}
-              <p className="text-[#94A3B8] text-xs sm:text-sm leading-relaxed max-w-md mb-5 sm:mb-6 font-normal">
+              <p className="w-full text-[#94A3B8] text-xs sm:text-sm leading-relaxed max-w-md mb-5 sm:mb-6 font-normal">
                 {t.hero.bio}
               </p>
 
@@ -157,12 +125,29 @@ export default function Hero() {
                 CENTER COLUMN: PROMINENT PORTRAIT CUTOUT
                 ================================================== */}
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, delay: 0.1 }}
+              initial={{ opacity: 0, y: 42, scale: 0.94, filter: 'blur(14px)' }}
+              animate={{ opacity: 1, y: 0, scale: 1, filter: 'blur(0px)' }}
+              transition={{ duration: 1.35, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
               className="md:col-span-2 lg:col-span-4 flex justify-center items-end relative z-10 order-1 lg:order-2 my-2 sm:my-0"
             >
               <div className="relative w-full max-w-[240px] sm:max-w-[300px] md:max-w-[340px] lg:max-w-[400px] mx-auto flex flex-col items-center">
+
+                <div className="pointer-events-none absolute inset-x-0 top-1/2 z-0 hidden -translate-y-1/2 justify-center select-none md:flex">
+                  <motion.h1
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+                    className="whitespace-nowrap text-center font-condensed font-black uppercase tracking-[0.06em]"
+                    style={{
+                      fontSize: 'clamp(52px, 10vw, 150px)',
+                      lineHeight: 0.85,
+                      color: 'rgba(136, 19, 55, 0.55)',
+                      textShadow: '0 0 60px rgba(185, 28, 28, 0.35)',
+                    }}
+                  >
+                    PORTFOLIO
+                  </motion.h1>
+                </div>
 
                 {/* Subtle Crimson Back-Light Behind Head */}
                 <div
@@ -189,6 +174,24 @@ export default function Hero() {
                       background: 'linear-gradient(180deg, transparent 0%, #0A0A0A 100%)',
                     }}
                   />
+                </div>
+
+                <div className="pointer-events-none absolute inset-x-0 top-1/2 z-20 hidden -translate-y-1/2 justify-center select-none md:flex">
+                  <motion.h1
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.9, delay: 0.45, ease: [0.16, 1, 0.3, 1] }}
+                    className="whitespace-nowrap text-center font-condensed font-black uppercase tracking-[0.06em]"
+                    style={{
+                      fontSize: 'clamp(52px, 10vw, 150px)',
+                      lineHeight: 0.85,
+                      WebkitTextStroke: '1.3px rgba(239, 68, 68, 0.65)',
+                      color: 'rgba(220, 38, 38, 0.08)',
+                      mixBlendMode: 'screen',
+                    }}
+                  >
+                    PORTFOLIO
+                  </motion.h1>
                 </div>
 
                 {/* Editorial verified pill under portrait */}

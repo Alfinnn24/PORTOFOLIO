@@ -4,6 +4,7 @@ export const translations = {
       home: "BERANDA",
       showcase: "SPASIAL 3D",
       projects: "PROYEK",
+      certificates: "SERTIFIKAT",
       music: "MUSIK",
       contact: "KONTAK",
       internBadge: "TERBUKA UNTUK MAGANG",
@@ -49,12 +50,17 @@ export const translations = {
         subtitle: "14+ Teknologi Modern Berputar dalam Sinkronisasi Arsitektur Terpadu",
         centerTag: "CORE DEVELOPER"
       },
-      spotify: {
-        title: "GLASS AUDIO PLAYER",
-        nowPlaying: "SEDANG DIPUTAR",
-        track: "Midnight Coding Session",
-        artist: "Moch Alfin • Focus Beats",
-        equalizer: "AUDIO EQUALIZER AKTIF"
+      soundtrack: {
+        title: "SIGNATURE SOUNDTRACK",
+        subtitle: "The Weeknd • Kurasi untuk coding malam",
+        nowPlaying: "PLAYLIST AKTIF",
+        cta: "BUKA SECTION MUSIK",
+        footer: "Satu pemutar • Satu playlist",
+        tracks: [
+          { title: "Blinding Lights", duration: "3:20" },
+          { title: "Save Your Tears", duration: "3:35" },
+          { title: "Starboy", duration: "3:50" }
+        ]
       },
       codeCanvas: {
         title: "LIVE CODE & UI PREVIEW",
@@ -79,6 +85,14 @@ export const translations = {
         sourceCode: "Kode Sumber GitHub",
         liveDemo: "Buka Live Demo"
       }
+    },
+    certificates: {
+      tag: "VERIFIED CREDENTIALS",
+      title: "SERTIFIKAT & KOMPETENSI",
+      subtitle: "Kumpulan sertifikasi dan pengakuan kompetensi yang mendukung perjalanan saya sebagai full stack developer.",
+      scrollHint: "Geser untuk menjelajah arsip mengambang 3D",
+      floatingLabel: "ARSIP MENGAMBANG 3D",
+      verified: "TERVERIFIKASI"
     },
     process: {
       eduSkillsTitle: "EDUCATION & SKILLS",
@@ -106,12 +120,12 @@ export const translations = {
       quoteFooter: "LET'S CREATE SOMETHING GREAT TOGETHER."
     },
     music: {
-      badge: "SOUNDTRACK CODING",
-      title: "A Little Music.",
-      subtitle: "A Lot of Ideas.",
-      desc: "Musik yang menemani proses saya mengubah ide menjadi sesuatu yang nyata. Berikut playlist resmi yang sering saya dengarkan saat coding dan memecahkan algoritma.",
-      playerHeader: "Official Spotify Player",
-      playerSub: "Curated Lo-Fi & Focus Flow",
+      badge: "THE WEEKND • CODING SOUNDTRACK",
+      title: "The Weeknd.",
+      subtitle: "After Hours.",
+      desc: "Satu playlist yang menemani proses saya mengubah ide menjadi sesuatu yang nyata. The Weeknd menjadi soundtrack saat coding, eksplorasi arsitektur, dan memecahkan algoritma.",
+      playerHeader: "The Weeknd • Official Playlist",
+      playerSub: "This Is The Weeknd",
       listenBtn: "Dengarkan di Spotify",
       headphones: "Terbaik dinikmati dengan headphone",
       noAutoplay: "Tanpa autoplay • Kontrol pengguna"
@@ -145,6 +159,7 @@ export const translations = {
       home: "HOME",
       showcase: "SPATIAL 3D",
       projects: "PROJECTS",
+      certificates: "CERTIFICATES",
       music: "MUSIC",
       contact: "CONTACT",
       internBadge: "OPEN FOR INTERNSHIP",
@@ -190,12 +205,17 @@ export const translations = {
         subtitle: "14+ Modern Technologies Rotating in Architecture Synchrony",
         centerTag: "CORE DEVELOPER"
       },
-      spotify: {
-        title: "GLASS AUDIO PLAYER",
-        nowPlaying: "NOW PLAYING",
-        track: "Midnight Coding Session",
-        artist: "Moch Alfin • Focus Beats",
-        equalizer: "AUDIO EQUALIZER ACTIVE"
+      soundtrack: {
+        title: "SIGNATURE SOUNDTRACK",
+        subtitle: "The Weeknd • Curated for late-night coding",
+        nowPlaying: "PLAYLIST ACTIVE",
+        cta: "OPEN MUSIC SECTION",
+        footer: "One player • One playlist",
+        tracks: [
+          { title: "Blinding Lights", duration: "3:20" },
+          { title: "Save Your Tears", duration: "3:35" },
+          { title: "Starboy", duration: "3:50" }
+        ]
       },
       codeCanvas: {
         title: "LIVE CODE & UI PREVIEW",
@@ -220,6 +240,14 @@ export const translations = {
         sourceCode: "GitHub Repository",
         liveDemo: "Open Live Demo"
       }
+    },
+    certificates: {
+      tag: "VERIFIED CREDENTIALS",
+      title: "CERTIFICATES & COMPETENCIES",
+      subtitle: "A collection of certifications and competency recognitions that support my journey as a full stack developer.",
+      scrollHint: "Scroll to explore the floating 3D archive",
+      floatingLabel: "FLOATING 3D ARCHIVE",
+      verified: "VERIFIED"
     },
     process: {
       eduSkillsTitle: "EDUCATION & SKILLS",
@@ -247,12 +275,12 @@ export const translations = {
       quoteFooter: "LET'S CREATE SOMETHING GREAT TOGETHER."
     },
     music: {
-      badge: "SOUNDTRACK FOR CODING",
-      title: "A Little Music.",
-      subtitle: "A Lot of Ideas.",
-      desc: "Music that accompanies my process of turning ideas into reality. Here is the curated official playlist I listen to while coding and crafting architecture.",
-      playerHeader: "Official Spotify Player",
-      playerSub: "Curated Lo-Fi & Focus Flow",
+      badge: "THE WEEKND • CODING SOUNDTRACK",
+      title: "The Weeknd.",
+      subtitle: "After Hours.",
+      desc: "One playlist that accompanies my process of turning ideas into reality. The Weeknd is the soundtrack while coding, exploring architecture, and solving algorithms.",
+      playerHeader: "The Weeknd • Official Playlist",
+      playerSub: "This Is The Weeknd",
       listenBtn: "Listen on Spotify",
       headphones: "Best experienced with headphones",
       noAutoplay: "No autoplay • User controlled"

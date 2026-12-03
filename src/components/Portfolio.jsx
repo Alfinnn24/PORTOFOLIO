@@ -7,6 +7,7 @@ import {
 import { projectsData } from '../data/portfolioData';
 import { useLanguage } from '../context/LanguageContext';
 import HolographicProjectCard from './HolographicProjectCard';
+import SkillsHologramOrbit from './SkillsHologramOrbit';
 
 export default function Portfolio() {
   const { t } = useLanguage();
@@ -109,7 +110,7 @@ export default function Portfolio() {
         </div>
 
         {/* Bottom Row: 2 Projects (Centered on Desktop) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 max-w-4xl mx-auto gap-6 sm:gap-7 mb-16 sm:mb-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 max-w-4xl mx-auto gap-6 sm:gap-7 mb-14 sm:mb-16">
           {projectsData.slice(3, 5).map((project, idx) => (
             <HolographicProjectCard
               key={project.id}
@@ -118,6 +119,14 @@ export default function Portfolio() {
               onSelect={setSelectedProject}
             />
           ))}
+        </div>
+
+        {/* ======================================================
+            2.5 HOLOGRAPHIC SKILLS ORBIT SHOWCASE (IMAGE 1:1 REPLICA)
+               Featuring: /alfin2.jpeg surrounded by 5 Floating Neon Glass Cards
+            ====================================================== */}
+        <div className="my-8 sm:my-12">
+          <SkillsHologramOrbit />
         </div>
 
         {/* ======================================================

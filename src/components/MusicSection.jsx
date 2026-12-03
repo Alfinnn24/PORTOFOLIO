@@ -2,9 +2,12 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Headphones, ExternalLink, Music2, Disc3 } from 'lucide-react';
 import { spotifyConfig } from '../data/portfolioData';
+import { useLanguage } from '../context/LanguageContext';
 import { scaleIn, viewportOnce } from '../lib/motion';
 
 export default function MusicSection() {
+  const { t } = useLanguage();
+
   return (
     <section id="music" className="py-20 relative overflow-hidden bg-[#0A0A0A]">
       <div className="section-divider mb-16" />
@@ -23,7 +26,7 @@ export default function MusicSection() {
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono text-xs font-semibold tracking-wide text-[#DC2626] bg-[#DC2626]/10 border border-[#DC2626]/30 mb-3">
             <Disc3 size={13} className="animate-spin" />
-            <span>SOUNDTRACK FOR CODING</span>
+            <span>{t.music.badge}</span>
           </div>
 
           <h2 className="font-display font-bold text-2xl sm:text-4xl text-white tracking-wide uppercase mb-3">
@@ -34,7 +37,7 @@ export default function MusicSection() {
           </h2>
 
           <p className="text-xs sm:text-sm text-[#94A3B8] max-w-xl mx-auto leading-relaxed">
-            {spotifyConfig.description}
+            {t.music.desc}
           </p>
         </div>
 
@@ -55,10 +58,10 @@ export default function MusicSection() {
                 </div>
                 <div>
                   <h4 className="font-display font-bold text-xs sm:text-sm text-white flex items-center gap-2 uppercase tracking-wider">
-                    Official Spotify Player
+                    {t.music.playerHeader}
                     <span className="w-2 h-2 rounded-full bg-[#1DB954] animate-ping" />
                   </h4>
-                  <p className="font-mono text-[10px] text-[#94A3B8]">Curated Lo-Fi &amp; Focus Flow</p>
+                  <p className="font-mono text-[10px] text-[#94A3B8]">{t.music.playerSub}</p>
                 </div>
               </div>
 
@@ -68,7 +71,7 @@ export default function MusicSection() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full font-mono text-xs font-semibold text-white bg-[#1DB954] hover:bg-[#1ed760] transition-colors shadow-md"
               >
-                <span>Listen on Spotify</span>
+                <span>{t.music.listenBtn}</span>
                 <ExternalLink size={12} />
               </a>
             </div>
@@ -92,9 +95,9 @@ export default function MusicSection() {
             <div className="flex items-center justify-between pt-3 mt-3 border-t border-white/5 font-mono text-[10px] sm:text-[11px] text-[#94A3B8]">
               <span className="flex items-center gap-1.5">
                 <Headphones size={13} className="text-[#DC2626]" />
-                Best experienced with headphones
+                {t.music.headphones}
               </span>
-              <span>No autoplay • User controlled</span>
+              <span>{t.music.noAutoplay}</span>
             </div>
           </div>
         </motion.div>

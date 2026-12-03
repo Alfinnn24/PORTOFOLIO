@@ -40,6 +40,15 @@
   }
 }
 
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* ============================================================
    GIANT EDITORIAL PORTFOLIO TYPOGRAPHY
    ============================================================ */
@@ -212,6 +221,89 @@
 }
 .rotate-y-180 {
   transform: rotateY(180deg);
+}
+
+/* ============================================================
+   3D FLOATING CERTIFICATE ARCHIVE
+   ============================================================ */
+@keyframes certFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-0.35deg);
+  }
+  50% {
+    transform: translate3d(0, -11px, 0) rotate(0.35deg);
+  }
+}
+
+@keyframes certAmbient {
+  0%, 100% {
+    opacity: 0.25;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: translate3d(0, -14px, 0) scale(1.06);
+  }
+}
+
+.cert-3d-track {
+  --cert-card-width: 84vw;
+  padding-left: calc(50% - (var(--cert-card-width) / 2));
+  padding-right: calc(50% - (var(--cert-card-width) / 2));
+}
+
+@media (min-width: 640px) {
+  .cert-3d-track {
+    --cert-card-width: 400px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cert-3d-track {
+    --cert-card-width: 440px;
+  }
+}
+
+.cert-3d-card {
+  transform-style: preserve-3d;
+  transform: perspective(1400px)
+    translate3d(0, var(--cert-y, 0px), var(--cert-z, 0px))
+    rotateY(var(--cert-ry, 0deg))
+    rotateX(var(--cert-rx, 0deg))
+    scale(var(--cert-scale, 1));
+  opacity: var(--cert-opacity, 1);
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.cert-float-inner {
+  animation: certFloat 7s ease-in-out infinite;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.cert-platform {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(220, 38, 38, 0.38) 0%,
+    rgba(127, 29, 29, 0.12) 45%,
+    transparent 72%
+  );
+  opacity: calc(0.25 + var(--cert-glow, 0) * 0.75);
+  transition: opacity 0.2s linear;
+}
+
+.cert-active-glow {
+  box-shadow:
+    0 0 0 1px rgba(220, 38, 38, 0.32),
+    0 0 38px rgba(220, 38, 38, 0.25),
+    inset 0 0 34px rgba(220, 38, 38, 0.07);
+  opacity: calc(var(--cert-glow, 0) * 0.9);
+  transition: opacity 0.2s linear;
+}
+
+.cert-ambient-orb {
+  animation: certAmbient 8s ease-in-out infinite;
 }
 
 /* Accessibility Reduced Motion */
