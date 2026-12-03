@@ -230,6 +230,16 @@ export const certificatesData = [
     credentialId: "DB-SQL-POLINEMA-2023-205",
     skills: ["Relational MySQL", "Normalization", "Query Optimization"],
     description: "Pengujian kompetensi dalam perancangan skema relasional, normalisasi data hingga 3NF, optimasi indeks, dan integritas data transaksi perbankan & akademik."
+  },
+  {
+    id: "cert-5",
+    title: "Frontend Web Development & UI/UX Design Fundamentals",
+    issuer: "Creative Technology Academy & Polinema Tech Club",
+    date: "2023",
+    badge: "FRONTEND & DESIGN",
+    credentialId: "UIUX-FRONTEND-2023-318",
+    skills: ["UI/UX Design", "Figma", "React.js", "Responsive Layout"],
+    description: "Sertifikasi perancangan antarmuka modern yang responsif, pembuatan design system di Figma, serta implementasi komponen React yang aksesibel dan konsisten."
   }
 ];
 
@@ -271,9 +281,11 @@ export const counterStats = [
 ];
 
 export const spotifyConfig = {
-  title: "A Little Music.",
-  subtitle: "A Lot of Ideas.",
-  description: "Musik yang menemani proses saya mengubah ide menjadi sesuatu yang nyata. Berikut playlist yang sering saya dengarkan saat coding, eksplorasi arsitektur perangkat lunak, dan membedah logika algoritma.",
-  playlistEmbedUrl: "https://open.spotify.com/embed/playlist/37i9dQZF1DXdLEN7aqioXM?utm_source=generator&theme=0",
-  spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1DXdLEN7aqioXM"
+  title: "The Weeknd.",
+  subtitle: "After Hours.",
+  artist: "The Weeknd",
+  playerSub: "This Is The Weeknd • Official Playlist",
+  description: "Satu playlist yang menemani proses saya mengubah ide menjadi sesuatu yang nyata. The Weeknd menjadi soundtrack saat coding, eksplorasi arsitektur perangkat lunak, dan membedah logika algoritma.",
+  playlistEmbedUrl: "https://open.spotify.com/embed/playlist/37i9dQZF1DX6bnzK9KPvrz?utm_source=generator&theme=0",
+  spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1DX6bnzK9KPvrz"
 };
