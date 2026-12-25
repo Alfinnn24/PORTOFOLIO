@@ -2,9 +2,10 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   Instagram, CheckCircle2, Sparkles, Terminal, Code2, Layers,
-  ExternalLink, Send, MoreHorizontal, Radio, Disc3, ArrowUpRight
+  ExternalLink, Send, MoreHorizontal, Radio
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { personalInfo } from '../data/portfolioData';
 
 export default function GlassShowcase3D() {
   const { t } = useLanguage();
@@ -82,7 +83,7 @@ export default function GlassShowcase3D() {
                   </div>
                   <div>
                     <div className="flex items-center gap-1.5 font-display font-bold text-sm text-white">
-                      <span>alfin.dsgn</span>
+                      <span>{personalInfo.socials.instagramHandle}</span>
                       <CheckCircle2 size={14} className="text-[#38BDF8] fill-[#38BDF8] text-black" />
                     </div>
                     <span className="font-mono text-[10px] text-[#94A3B8]">Creative Developer Pass</span>
@@ -113,19 +114,19 @@ export default function GlassShowcase3D() {
                 <div className="flex-1 grid grid-cols-3 gap-2 text-center">
                   <div>
                     <span className="font-display font-black text-base sm:text-lg text-white block">
-                      {t.showcase.igCard.posts}
+                      {personalInfo.socials.instagramStats.posts}
                     </span>
                     <span className="font-mono text-[10px] text-[#94A3B8] uppercase">Posts</span>
                   </div>
                   <div>
                     <span className="font-display font-black text-base sm:text-lg text-white block">
-                      {t.showcase.igCard.followers}
+                      {personalInfo.socials.instagramStats.followers}
                     </span>
                     <span className="font-mono text-[10px] text-[#94A3B8] uppercase">Followers</span>
                   </div>
                   <div>
                     <span className="font-display font-black text-base sm:text-lg text-white block">
-                      {t.showcase.igCard.following}
+                      {personalInfo.socials.instagramStats.following}
                     </span>
                     <span className="font-mono text-[10px] text-[#94A3B8] uppercase">Following</span>
                   </div>
@@ -166,7 +167,7 @@ export default function GlassShowcase3D() {
             {/* Action Buttons */}
             <div className="grid grid-cols-2 gap-3 pt-3 border-t border-white/10">
               <a
-                href="https://instagram.com/alfinburhanudinn"
+                href={personalInfo.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="py-2.5 rounded-xl bg-[#E50914] hover:bg-[#B91C1C] text-white font-mono text-xs font-bold tracking-wider text-center transition-all shadow-[0_4px_15px_rgba(229,9,20,0.4)] flex items-center justify-center gap-1.5"
@@ -274,96 +275,6 @@ export default function GlassShowcase3D() {
             <div className="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[10px] text-[#94A3B8]">
               <span>Synchronized Architecture</span>
               <span className="text-[#E50914] font-semibold">Continuous Evolution ✦</span>
-            </div>
-          </motion.div>
-
-          {/* ====================================================
-              WIDGET 3: SIGNATURE SOUNDTRACK (ONE PLAYER ONLY)
-              ==================================================== */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            whileHover={{ y: -6, transition: { duration: 0.3 } }}
-            className="rounded-3xl p-6 sm:p-7 bg-white/[0.04] backdrop-blur-xl border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.8)] flex flex-col justify-between relative overflow-hidden group"
-          >
-            <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent" />
-
-            <div>
-              <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
-                <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-[#1DB954] flex items-center justify-center text-black font-black shadow-md">
-                    <Disc3 size={16} />
-                  </div>
-                  <div>
-                    <h3 className="font-display font-bold text-sm text-white uppercase tracking-wider">
-                      {t.showcase.soundtrack.title}
-                    </h3>
-                    <div className="flex items-center gap-1.5 font-mono text-[10px] text-[#1DB954]">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#1DB954] animate-ping" />
-                      <span>{t.showcase.soundtrack.nowPlaying}</span>
-                    </div>
-                  </div>
-                </div>
-                <span className="px-2.5 py-1 rounded-full font-mono text-[9px] text-[#1DB954] bg-[#1DB954]/10 border border-[#1DB954]/30 font-bold">
-                  THE WEEKND
-                </span>
-              </div>
-
-              <div className="flex items-center gap-4 sm:gap-5 mb-5">
-                <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-white/15 shadow-xl flex-shrink-0 group-hover:scale-105 transition-transform duration-500">
-                  <img
-                    src="/alfin5.jpeg"
-                    alt="The Weeknd soundtrack"
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-                  <span className="absolute bottom-2 left-2 font-mono text-[8px] font-bold uppercase tracking-widest text-white">
-                    XO
-                  </span>
-                </div>
-
-                <div className="flex-1 min-w-0">
-                  <span className="font-mono text-[9px] text-[#DC2626] uppercase tracking-widest block mb-0.5">
-                    OFFICIAL PLAYLIST
-                  </span>
-                  <h4 className="font-display font-bold text-base sm:text-lg text-white truncate">
-                    This Is The Weeknd
-                  </h4>
-                  <p className="font-mono text-xs text-[#94A3B8] truncate">
-                    {t.showcase.soundtrack.subtitle}
-                  </p>
-                </div>
-              </div>
-
-              <div className="space-y-1.5 mb-5">
-                {t.showcase.soundtrack.tracks.map((track, idx) => (
-                  <div
-                    key={track.title}
-                    className="flex items-center gap-2.5 rounded-lg border border-white/5 bg-black/20 px-2.5 py-1.5"
-                  >
-                    <span className="w-3 font-mono text-[9px] text-[#DC2626]">
-                      {String(idx + 1).padStart(2, '0')}
-                    </span>
-                    <span className="flex-1 truncate font-mono text-[11px] text-[#F8FAFC]">
-                      {track.title}
-                    </span>
-                    <span className="font-mono text-[9px] text-[#64748B]">{track.duration}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
-              <span className="font-mono text-[9px] text-[#94A3B8]">{t.showcase.soundtrack.footer}</span>
-              <a
-                href="#music"
-                className="inline-flex items-center gap-1.5 rounded-full bg-[#1DB954] px-3 py-1.5 font-mono text-[10px] font-bold text-black transition-colors hover:bg-[#1ed760]"
-              >
-                <span>{t.showcase.soundtrack.cta}</span>
-                <ArrowUpRight size={12} />
-              </a>
             </div>
           </motion.div>
 

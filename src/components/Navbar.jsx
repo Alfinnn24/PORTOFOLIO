@@ -13,7 +13,8 @@ export default function Navbar() {
     { id: 'hero',         label: t.nav.home },
     { id: 'portfolio',    label: t.nav.projects },
     { id: 'certificates', label: t.nav.certificates },
-    { id: 'music',        label: t.nav.soundtrack },
+    { id: 'reel',         label: t.nav.reel },
+    { id: 'music',        label: t.nav.music },
     { id: 'contact',      label: t.nav.contact },
   ], [t]);
 
@@ -118,17 +119,11 @@ export default function Navbar() {
           <button
             onClick={() => scrollTo('music')}
             className="p-1.5 sm:p-2 rounded-full border transition-all text-xs flex items-center gap-1 bg-white/5 border-white/10 text-[#94A3B8] hover:text-white hover:bg-white/10 hover:border-[#1DB954]/50"
-            title={t.nav.soundtrack}
-            aria-label={t.nav.soundtrack}
+            title={t.nav.music}
+            aria-label={t.nav.music}
           >
             <Music2 size={13} />
           </button>
-
-          {/* Internship Status Badge (Pulsing Green Pill) */}
-          <div className="hidden lg:flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-[10px] font-mono tracking-wider shadow-[0_0_12px_rgba(16,185,129,0.2)]">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)] animate-pulse" />
-            <span className="font-semibold">{t.nav.internBadge}</span>
-          </div>
 
           {/* Mobile Hamburger Button */}
           <button

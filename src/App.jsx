@@ -8,6 +8,7 @@ import Hero from './components/Hero';
 import GlassShowcase3D from './components/GlassShowcase3D';
 import Portfolio from './components/Portfolio';
 import Certificates from './components/Certificates';
+import MotionReel from './components/MotionReel';
 import MusicSection from './components/MusicSection';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -42,6 +43,8 @@ export default function App() {
           <Portfolio />
 
           <Certificates />
+
+          <MotionReel />
 
           <MusicSection />
 
