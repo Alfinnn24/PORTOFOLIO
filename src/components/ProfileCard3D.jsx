@@ -324,7 +324,7 @@ export default function ProfileCard3D() {
             <div className="flex flex-col gap-1.5 font-mono text-[11px] text-[#94A3B8]">
               <div className="flex items-center gap-2">
                 <Globe size={13} className="text-[#38BDF8]" />
-                <span className="text-white">www.alfari.my.id</span>
+                <span className="text-white">{personalInfo.websiteUrl.replace(/^https?:\/\//, '')}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Github size={13} className="text-[#38BDF8]" />
@@ -336,7 +336,7 @@ export default function ProfileCard3D() {
               </div>
               <div className="flex items-center gap-2">
                 <MapPin size={13} className="text-[#38BDF8]" />
-                <span>Malang, Jawa Timur</span>
+                <span>{personalInfo.location}</span>
               </div>
             </div>
 

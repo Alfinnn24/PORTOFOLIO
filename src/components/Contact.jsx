@@ -14,6 +14,8 @@ export default function Contact() {
   const [success, setSuccess] = useState(false);
   const [errorMsg, setError]  = useState('');
   const [copied, setCopied]   = useState(false);
+  const websiteDisplay = personalInfo.websiteUrl.replace(/^https?:\/\//, '').replace(/\/$/, '');
+  const whatsappDisplay = personalInfo.phoneDisplay || personalInfo.whatsapp;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(personalInfo.email);
@@ -116,12 +118,12 @@ export default function Contact() {
               <div className="flex flex-col">
                 <span className="font-mono text-[9px] sm:text-[10px] text-[#94A3B8] uppercase tracking-wider">{t.contact.domainLabel}</span>
                 <a
-                  href="https://www.alfari.my.id"
+                  href={personalInfo.websiteUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs sm:text-sm text-white font-medium hover:text-[#DC2626] transition-colors"
                 >
-                  www.alfari.my.id
+                  {websiteDisplay}
                 </a>
               </div>
             </div>
@@ -134,12 +136,12 @@ export default function Contact() {
               <div className="flex flex-col">
                 <span className="font-mono text-[9px] sm:text-[10px] text-[#94A3B8] uppercase tracking-wider">{t.contact.whatsappLabel}</span>
                 <a
-                  href="https://wa.me/6285748982798"
+                  href={personalInfo.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs sm:text-sm text-white font-medium hover:text-[#DC2626] transition-colors"
                 >
-                  +62 857 4898 2798
+                  {whatsappDisplay}
                 </a>
               </div>
             </div>
@@ -152,7 +154,7 @@ export default function Contact() {
               <div className="flex flex-col">
                 <span className="font-mono text-[9px] sm:text-[10px] text-[#94A3B8] uppercase tracking-wider">{t.contact.locationLabel}</span>
                 <span className="text-xs sm:text-sm text-white font-medium">
-                  {t.contact.locationValue}
+                  {personalInfo.location}
                 </span>
               </div>
             </div>
@@ -171,7 +173,6 @@ export default function Contact() {
                   <span className="w-2.5 h-2.5 rounded-full bg-[#EF4444]/80" />
                   <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]/80" />
                   <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]/80" />
-                  <span className="font-mono text-[10px] text-[#94A3B8] ml-2">alfin-desk:~</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#E50914] animate-ping" />

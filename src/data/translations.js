@@ -5,9 +5,9 @@ export const translations = {
       showcase: "SPASIAL 3D",
       projects: "PROYEK",
       certificates: "SERTIFIKAT",
+      reel: "REEL",
       music: "MUSIK",
       contact: "KONTAK",
-      internBadge: "TERBUKA UNTUK MAGANG",
       soundOn: "SUARA AKTIF",
       soundOff: "SUARA NONAKTIF"
     },
@@ -37,30 +37,18 @@ export const translations = {
       subtitle: "Eksplorasi representasi spasial 3D dengan kartu kaca translusen, orbit teknologi interaktif, pemutar audio dinamis, dan kanvas kode real-time.",
       igCard: {
         role: "Creative Developer & UI Engineer",
-        location: "Malang / Surabaya, Indonesia",
+        location: "Malang/Probolinggo",
         posts: "142",
-        followers: "12.8k",
-        following: "350",
+        followers: "813",
+        following: "600",
         bio: "Turning ideas into 3D digital realities ⚡ Specialized in React, GSAP & Creative Interfaces.",
-        followBtn: "Follow @alfin.dsgn",
+        followBtn: "Follow @alfinburhanudinn",
         messageBtn: "Kirim Pesan"
       },
       orbit: {
         title: "TECH STACK 3D ORBIT",
         subtitle: "14+ Teknologi Modern Berputar dalam Sinkronisasi Arsitektur Terpadu",
         centerTag: "CORE DEVELOPER"
-      },
-      soundtrack: {
-        title: "SIGNATURE SOUNDTRACK",
-        subtitle: "The Weeknd • Kurasi untuk coding malam",
-        nowPlaying: "PLAYLIST AKTIF",
-        cta: "BUKA SECTION MUSIK",
-        footer: "Satu pemutar • Satu playlist",
-        tracks: [
-          { title: "Blinding Lights", duration: "3:20" },
-          { title: "Save Your Tears", duration: "3:35" },
-          { title: "Starboy", duration: "3:50" }
-        ]
       },
       codeCanvas: {
         title: "LIVE CODE & UI PREVIEW",
@@ -90,9 +78,27 @@ export const translations = {
       tag: "VERIFIED CREDENTIALS",
       title: "SERTIFIKAT & KOMPETENSI",
       subtitle: "Kumpulan sertifikasi dan pengakuan kompetensi yang mendukung perjalanan saya sebagai full stack developer.",
-      scrollHint: "Geser untuk menjelajah arsip mengambang 3D",
-      floatingLabel: "ARSIP MENGAMBANG 3D",
+      scrollHint: "Scroll untuk menjelajah arsip parallax horizontal",
+      floatingLabel: "ARSIP PARALLAX HORIZONTAL",
       verified: "TERVERIFIKASI"
+    },
+    reel: {
+      badge: "MOTION REEL • CODE-DRIVEN",
+      title: "SHOWREEL ANIMASI",
+      subtitle: "Rangkuman visual proyek dan eksplorasi antarmuka, dianimasikan langsung dengan kode.",
+      play: "PUTAR REEL",
+      pause: "JEDA REEL",
+      live: "LIVE ANIMATION",
+      sceneLabel: "SCENE",
+      cta: "LIHAT SEMUA PROYEK",
+      reduced: "Animasi dijeda karena preferensi gerak minimal.",
+      scenes: [
+        "MONERIZE • FINTECH APP",
+        "OPERASIONAL • ENTERPRISE",
+        "PKL & CSR • PUBLIC SYSTEM",
+        "PRESMA • ACADEMIC PORTAL",
+        "SMART CLASS • IOT PLATFORM"
+      ]
     },
     process: {
       eduSkillsTitle: "EDUCATION & SKILLS",
@@ -138,7 +144,7 @@ export const translations = {
       domainLabel: "DOMAIN PORTOFOLIO",
       whatsappLabel: "WHATSAPP LANGSUNG",
       locationLabel: "DOMISILI & KAMPUS",
-      locationValue: "Malang / Surabaya, Indonesia",
+      locationValue: "Malang/Probolinggo",
       mockupTag: "DIGITAL WORKSPACE",
       formTitle: "KIRIM PESAN CEPAT",
       namePlaceholder: "Nama Anda / Perusahaan",
@@ -160,9 +166,9 @@ export const translations = {
       showcase: "SPATIAL 3D",
       projects: "PROJECTS",
       certificates: "CERTIFICATES",
+      reel: "REEL",
       music: "MUSIC",
       contact: "CONTACT",
-      internBadge: "OPEN FOR INTERNSHIP",
       soundOn: "SOUND ON",
       soundOff: "SOUND OFF"
     },
@@ -192,30 +198,18 @@ export const translations = {
       subtitle: "Explore 3D spatial representations with translucent glass cards, interactive tech orbit, dynamic audio widget, and live code canvas.",
       igCard: {
         role: "Creative Developer & UI Engineer",
-        location: "Malang / Surabaya, Indonesia",
+        location: "Malang/Probolinggo",
         posts: "142",
-        followers: "12.8k",
-        following: "350",
+        followers: "813",
+        following: "600",
         bio: "Turning ideas into 3D digital realities ⚡ Specialized in React, GSAP & Creative Interfaces.",
-        followBtn: "Follow @alfin.dsgn",
+        followBtn: "Follow @alfinburhanudinn",
         messageBtn: "Send Message"
       },
       orbit: {
         title: "TECH STACK 3D ORBIT",
         subtitle: "14+ Modern Technologies Rotating in Architecture Synchrony",
         centerTag: "CORE DEVELOPER"
-      },
-      soundtrack: {
-        title: "SIGNATURE SOUNDTRACK",
-        subtitle: "The Weeknd • Curated for late-night coding",
-        nowPlaying: "PLAYLIST ACTIVE",
-        cta: "OPEN MUSIC SECTION",
-        footer: "One player • One playlist",
-        tracks: [
-          { title: "Blinding Lights", duration: "3:20" },
-          { title: "Save Your Tears", duration: "3:35" },
-          { title: "Starboy", duration: "3:50" }
-        ]
       },
       codeCanvas: {
         title: "LIVE CODE & UI PREVIEW",
@@ -245,9 +239,27 @@ export const translations = {
       tag: "VERIFIED CREDENTIALS",
       title: "CERTIFICATES & COMPETENCIES",
       subtitle: "A collection of certifications and competency recognitions that support my journey as a full stack developer.",
-      scrollHint: "Scroll to explore the floating 3D archive",
-      floatingLabel: "FLOATING 3D ARCHIVE",
+      scrollHint: "Scroll to explore the horizontal parallax archive",
+      floatingLabel: "HORIZONTAL PARALLAX ARCHIVE",
       verified: "VERIFIED"
+    },
+    reel: {
+      badge: "MOTION REEL • CODE-DRIVEN",
+      title: "ANIMATED SHOWREEL",
+      subtitle: "A visual recap of projects and interface explorations, animated directly with code.",
+      play: "PLAY REEL",
+      pause: "PAUSE REEL",
+      live: "LIVE ANIMATION",
+      sceneLabel: "SCENE",
+      cta: "VIEW ALL PROJECTS",
+      reduced: "Animation paused because of the reduced-motion preference.",
+      scenes: [
+        "MONERIZE • FINTECH APP",
+        "OPERASIONAL • ENTERPRISE",
+        "PKL & CSR • PUBLIC SYSTEM",
+        "PRESMA • ACADEMIC PORTAL",
+        "SMART CLASS • IOT PLATFORM"
+      ]
     },
     process: {
       eduSkillsTitle: "EDUCATION & SKILLS",
@@ -293,7 +305,7 @@ export const translations = {
       domainLabel: "PORTFOLIO DOMAIN",
       whatsappLabel: "DIRECT WHATSAPP",
       locationLabel: "LOCATION",
-      locationValue: "Malang / Surabaya, Indonesia",
+      locationValue: "Malang/Probolinggo",
       mockupTag: "DIGITAL WORKSPACE",
       formTitle: "SEND A QUICK MESSAGE",
       namePlaceholder: "Your Name / Organization",

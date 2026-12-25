@@ -15,19 +15,25 @@ export const personalInfo = {
   major: "D4 Teknik Informatika",
   status: "Available for Internship & Projects",
   email: "alfin9827@gmail.com",
-  whatsapp: "https://wa.me/6285748982798",
-  location: "Malang, Jawa Timur, Indonesia",
-  websiteUrl: "https://www.alfari.my.id",
+  whatsapp: "https://wa.me/6285177461251",
+  phoneDisplay: "+62 851-7746-1251",
+  location: "Malang/Probolinggo",
+  websiteUrl: "https://www.mochalfinburhanudin.my.id/",
   
   aboutDescription: "Saya adalah seorang developer yang memiliki ketertarikan pada pengembangan aplikasi web, sistem informasi, dan teknologi modern. Saya senang membangun aplikasi yang tidak hanya memiliki tampilan menarik, tetapi juga fungsional, responsif, dan mudah digunakan.",
   
   socials: {
     github: "https://github.com/Alfinnn24",
     instagram: "https://instagram.com/alfinburhanudinn",
+    instagramHandle: "alfinburhanudinn",
+    instagramStats: { posts: "142", followers: "813", following: "600" },
     linkedin: "https://www.linkedin.com/in/mochalfinburhanudin/",
     tiktok: "https://tiktok.com/@alfinburhanudin",
-    whatsapp: "https://wa.me/6285748982798",
+    whatsapp: "https://wa.me/6285177461251",
     email: "mailto:alfin9827@gmail.com"
+  },
+  portfolio: {
+    websiteLabel: "mochalfinburhanudin.my.id"
   }
 };
 

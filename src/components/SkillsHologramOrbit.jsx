@@ -321,7 +321,7 @@ export default function SkillsHologramOrbit() {
           DIGITAL IDENTITY
         </h4>
         <div className="flex items-center justify-center gap-2 mt-3 font-mono text-xs text-[#94A3B8]">
-          <span>Malang, Indonesia</span>
+          <span>Malang/Probolinggo</span>
           <span>•</span>
           <span className="text-cyan-400">Politeknik Negeri Malang</span>
         </div>
